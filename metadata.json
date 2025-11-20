@@ -1,0 +1,8 @@
+{
+  "name": "OfficeVR Generator",
+  "description": "A 3D office visualization tool that converts floor plan images into navigable A-Frame VR scenes using Gemini Vision.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

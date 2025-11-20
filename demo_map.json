@@ -1,0 +1,4279 @@
+{
+  "scene": {
+    "width": 20.6,
+    "depth": 23,
+    "ceilingHeight": 2.8,
+    "walls": [
+      {
+        "id": "jliqirgyk",
+        "start": {
+          "x": 37.74321065990207,
+          "y": 2.952161858556793
+        },
+        "end": {
+          "x": 23.41302375793457,
+          "y": 2.952161858556793
+        },
+        "height": 3,
+        "color": "#aaddff",
+        "thickness": 0.05,
+        "dash": [
+          0.4,
+          0.4
+        ],
+        "material": "GLASS"
+      },
+      {
+        "id": "yw82ixobv",
+        "start": {
+          "x": 23.335094451904297,
+          "y": 4.103828840221542
+        },
+        "end": {
+          "x": 23.335094451904297,
+          "y": 19.26482884022154
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "k6xbsc3z8",
+        "start": {
+          "x": 38.663953849926976,
+          "y": 7.050221489939483
+        },
+        "end": {
+          "x": 38.663953849926976,
+          "y": 10.579371969675863
+        },
+        "height": 3,
+        "color": "#e0e0e0",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "l1bay0t77",
+        "start": {
+          "x": 34.07845392627486,
+          "y": 19.287324905395508
+        },
+        "end": {
+          "x": 38.59240856933594,
+          "y": 19.287324905395508
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER",
+        "color": "#333f4f"
+      },
+      {
+        "id": "sa9ehtlt1",
+        "start": {
+          "x": 23.998860931396486,
+          "y": 19.307510471343996
+        },
+        "end": {
+          "x": 23.998860931396486,
+          "y": 22.754510471343995
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "4whmofpq0",
+        "start": {
+          "x": 24.003415298461917,
+          "y": 19.31206674575806
+        },
+        "end": {
+          "x": 23.308415298461917,
+          "y": 19.31206674575806
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "7092w7j4q",
+        "start": {
+          "x": 26.047713470458987,
+          "y": 19.301015567779544
+        },
+        "end": {
+          "x": 26.047713470458987,
+          "y": 22.77372108899065
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "283zbr6up",
+        "start": {
+          "x": 31.07966303651493,
+          "y": 22.777285480499273
+        },
+        "end": {
+          "x": 26.13766303651493,
+          "y": 22.777285480499273
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "pn27e6uzb",
+        "start": {
+          "x": 26.814592202459302,
+          "y": 24.9163784980774
+        },
+        "end": {
+          "x": 25.280592202459303,
+          "y": 24.9163784980774
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "tno9j76p2",
+        "start": {
+          "x": 30.739034112249342,
+          "y": 24.900741672515878
+        },
+        "end": {
+          "x": 29.205034112249344,
+          "y": 24.900741672515878
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "r5gxj5qp1",
+        "start": {
+          "x": 38.662357330322266,
+          "y": 10.633342742919922
+        },
+        "end": {
+          "x": 44.97235733032227,
+          "y": 10.633342742919922
+        },
+        "height": 3,
+        "color": "#e0e0e0",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "3rwc9yda4",
+        "start": {
+          "x": 44.95282745361328,
+          "y": 22.381065368652344
+        },
+        "end": {
+          "x": 44.95282745361328,
+          "y": 11.624238283668502
+        },
+        "height": 3,
+        "color": "#aaddff",
+        "thickness": 0.05,
+        "dash": [
+          0.4,
+          0.4
+        ],
+        "material": "GLASS"
+      },
+      {
+        "id": "q3iye6irz",
+        "start": {
+          "x": 42.96524124145508,
+          "y": 30.322623503433874
+        },
+        "end": {
+          "x": 42.96524124145508,
+          "y": 34.85824815750122
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "y4tfwbwlm",
+        "start": {
+          "x": 35.514109039306646,
+          "y": 23.874888324737555
+        },
+        "end": {
+          "x": 35.514109039306646,
+          "y": 36.54088832473755
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "50okeu8y4",
+        "start": {
+          "x": 45.2361068725586,
+          "y": 36.461416721344
+        },
+        "end": {
+          "x": 35.498747046284265,
+          "y": 36.461416721344
+        },
+        "height": 3,
+        "color": "#babab2",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "fpwwl28iq",
+        "start": {
+          "x": 30.80983695983887,
+          "y": 24.8452711391107
+        },
+        "end": {
+          "x": 30.80983695983887,
+          "y": 36.5412711391107
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "zenf9hgob",
+        "start": {
+          "x": 34.22961349487305,
+          "y": 25.313503866161483
+        },
+        "end": {
+          "x": 34.22961349487305,
+          "y": 36.43050386616149
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "acrk8vx8t",
+        "start": {
+          "x": 23.882412719726567,
+          "y": 22.7960789680481
+        },
+        "end": {
+          "x": 20.086412719726567,
+          "y": 22.7960789680481
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "tqlo249b2",
+        "start": {
+          "x": 24.073229217529303,
+          "y": 24.925135517120367
+        },
+        "end": {
+          "x": 20.277229217529303,
+          "y": 24.925135517120367
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "j1ajiinge",
+        "start": {
+          "x": 40.43226428345326,
+          "y": 29.419374465942383
+        },
+        "end": {
+          "x": 41.355648040771484,
+          "y": 29.419374465942383
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "70h7gjjwc",
+        "start": {
+          "x": 40.45299868897084,
+          "y": 30.634847259521486
+        },
+        "end": {
+          "x": 41.376382446289064,
+          "y": 30.634847259521486
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "24gmrtlhs",
+        "start": {
+          "x": 41.39185333251953,
+          "y": 30.59601402282715
+        },
+        "end": {
+          "x": 41.39185333251953,
+          "y": 29.418817577888355
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "wl526d27h",
+        "start": {
+          "x": 40.396236419677734,
+          "y": 30.650320053100586
+        },
+        "end": {
+          "x": 40.396236419677734,
+          "y": 29.47368049621582
+        },
+        "height": 3,
+        "color": "#aaddff",
+        "thickness": 0.05,
+        "dash": [
+          0.4,
+          0.4
+        ],
+        "material": "GLASS"
+      },
+      {
+        "id": "t5dj4t9la",
+        "start": {
+          "x": 40.434890321050915,
+          "y": 27.611789321899415
+        },
+        "end": {
+          "x": 41.35827407836914,
+          "y": 27.611789321899415
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "y1btgutxm",
+        "start": {
+          "x": 40.455624726568495,
+          "y": 28.82726211547852
+        },
+        "end": {
+          "x": 41.37900848388672,
+          "y": 28.82726211547852
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "rhgoiwrzh",
+        "start": {
+          "x": 41.39447937011719,
+          "y": 28.78842887878418
+        },
+        "end": {
+          "x": 41.39447937011719,
+          "y": 27.611232433845387
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "ygkixhfax",
+        "start": {
+          "x": 40.39886245727539,
+          "y": 28.84273490905762
+        },
+        "end": {
+          "x": 40.39886245727539,
+          "y": 27.666095352172853
+        },
+        "height": 3,
+        "color": "#aaddff",
+        "thickness": 0.05,
+        "dash": [
+          0.4,
+          0.4
+        ],
+        "material": "GLASS"
+      },
+      {
+        "id": "s1bl553d7",
+        "start": {
+          "x": 40.43489413574818,
+          "y": 25.801576232910158
+        },
+        "end": {
+          "x": 41.35827789306641,
+          "y": 25.801576232910158
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "p7v1cjwev",
+        "start": {
+          "x": 40.45562854126576,
+          "y": 27.01704902648926
+        },
+        "end": {
+          "x": 41.37901229858399,
+          "y": 27.01704902648926
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "qi7acag1z",
+        "start": {
+          "x": 41.394483184814455,
+          "y": 26.978215789794923
+        },
+        "end": {
+          "x": 41.394483184814455,
+          "y": 25.80101934485613
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "0fdcoe3r1",
+        "start": {
+          "x": 40.39886627197266,
+          "y": 27.03252182006836
+        },
+        "end": {
+          "x": 40.39886627197266,
+          "y": 25.855882263183595
+        },
+        "height": 3,
+        "color": "#aaddff",
+        "thickness": 0.05,
+        "dash": [
+          0.4,
+          0.4
+        ],
+        "material": "GLASS"
+      },
+      {
+        "id": "oqbalyf31",
+        "start": {
+          "x": 46.460453033447266,
+          "y": 34.7052001953125
+        },
+        "end": {
+          "x": 42.948638916015625,
+          "y": 34.7052001953125
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "urn2d1d24",
+        "start": {
+          "x": 46.40614700317383,
+          "y": 29.3288631439209
+        },
+        "end": {
+          "x": 43.0208559086974,
+          "y": 29.3288631439209
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "47qch0nir",
+        "start": {
+          "x": 46.659576416015625,
+          "y": 25.78084373474121
+        },
+        "end": {
+          "x": 43.02104568481445,
+          "y": 25.78084373474121
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "adjzqxn3d",
+        "start": {
+          "x": 46.56906509399414,
+          "y": 21.786739349365234
+        },
+        "end": {
+          "x": 43.01606509399414,
+          "y": 21.786739349365234
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER",
+        "color": "#555555"
+      },
+      {
+        "id": "y21k9suqx",
+        "start": {
+          "x": 46.58906936645508,
+          "y": 21.849512100219727
+        },
+        "end": {
+          "x": 46.58906936645508,
+          "y": 34.705079321148105
+        },
+        "height": 3,
+        "color": "#aaddff",
+        "thickness": 0.05,
+        "dash": [
+          0.4,
+          0.4
+        ],
+        "material": "GLASS"
+      },
+      {
+        "id": "2d6orhwsy",
+        "start": {
+          "x": 43.02827519532741,
+          "y": 22.592163571152085
+        },
+        "end": {
+          "x": 43.02827519532741,
+          "y": 21.800474826064715
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "vkqsdpez3",
+        "start": {
+          "x": 42.99354008790554,
+          "y": 25.778717144760485
+        },
+        "end": {
+          "x": 42.99354008790554,
+          "y": 23.479526797500263
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "x23178v4m",
+        "start": {
+          "x": 43.02227391358913,
+          "y": 29.282638272079822
+        },
+        "end": {
+          "x": 43.02227391358913,
+          "y": 26.69737843403264
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "5988d3bnb",
+        "start": {
+          "x": 41.24629211425781,
+          "y": 33.136226654052734
+        },
+        "end": {
+          "x": 35.64656353913455,
+          "y": 33.136226654052734
+        },
+        "height": 3,
+        "color": "#aaddff",
+        "thickness": 0.05,
+        "dash": [
+          0.4,
+          0.4
+        ],
+        "material": "GLASS"
+      },
+      {
+        "id": "1q8pvgkpx",
+        "start": {
+          "x": 41.15571975708008,
+          "y": 33.987606048583984
+        },
+        "end": {
+          "x": 41.15571975708008,
+          "y": 36.307606048583985
+        },
+        "height": 3,
+        "color": "#aaddff",
+        "thickness": 0.05,
+        "dash": [
+          0.4,
+          0.4
+        ],
+        "material": "GLASS"
+      },
+      {
+        "id": "nbr67td27",
+        "start": {
+          "x": 35.45100882843587,
+          "y": 24.069701862335215
+        },
+        "end": {
+          "x": 33.06562943390462,
+          "y": 24.069701862335215
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "dfr2h2xyn",
+        "start": {
+          "x": 32.935331948553056,
+          "y": 22.08666162490846
+        },
+        "end": {
+          "x": 32.37950806549642,
+          "y": 22.08666162490846
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "0ueg8hmw3",
+        "start": {
+          "x": 34.06065009430501,
+          "y": 21.21216199825909
+        },
+        "end": {
+          "x": 34.06065009430501,
+          "y": 19.363528317977405
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "15swd95z7",
+        "start": {
+          "x": 34.05717871979329,
+          "y": 21.207455539703382
+        },
+        "end": {
+          "x": 33.06594678155884,
+          "y": 21.207455539703382
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "58ulvq8pj",
+        "start": {
+          "x": 32.957214776311844,
+          "y": 22.084863958880305
+        },
+        "end": {
+          "x": 32.957214776311844,
+          "y": 21.20792685317995
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "gxen1xp7y",
+        "start": {
+          "x": 31.082347909246415,
+          "y": 22.780052099749447
+        },
+        "end": {
+          "x": 31.082347909246415,
+          "y": 21.90311499404909
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "qhv6eqhxf",
+        "start": {
+          "x": 38.651466369628906,
+          "y": 2.959731101989746
+        },
+        "end": {
+          "x": 38.651466369628906,
+          "y": 6.917700220920133
+        },
+        "height": 3,
+        "color": "#aaddff",
+        "thickness": 0.05,
+        "dash": [
+          0.4,
+          0.4
+        ],
+        "material": "GLASS"
+      },
+      {
+        "id": "f5pp55u0o",
+        "start": {
+          "x": 37.408103942871094,
+          "y": 4.071852207183838
+        },
+        "end": {
+          "x": 38.62018095472748,
+          "y": 4.071852207183838
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "dig466n57",
+        "start": {
+          "x": 44.68168258666992,
+          "y": 11.601634979248047
+        },
+        "end": {
+          "x": 44.68168258666992,
+          "y": 10.657634979248048
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "1ai3qw5vf",
+        "start": {
+          "x": 30.115153884887697,
+          "y": 4.095214939117431
+        },
+        "end": {
+          "x": 30.829111542496037,
+          "y": 4.095214939117431
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "rcrbihv07",
+        "start": {
+          "x": 30.116764130386663,
+          "y": 3.256388128881369
+        },
+        "end": {
+          "x": 30.116764130386663,
+          "y": 4.129548978805541
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "ir084ya3e",
+        "start": {
+          "x": 30.875837006363227,
+          "y": 3.248895205144797
+        },
+        "end": {
+          "x": 30.875837006363227,
+          "y": 4.122056055068969
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "4b7rr4b7s",
+        "start": {
+          "x": 37.321748032364205,
+          "y": 3.172837628011618
+        },
+        "end": {
+          "x": 37.321748032364205,
+          "y": 4.04599847793579
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "6dfhb1zn6",
+        "start": {
+          "x": 22.99295202711518,
+          "y": 3.2858791719721894
+        },
+        "end": {
+          "x": 22.99295202711518,
+          "y": 4.159040021896361
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "e0ted8cun",
+        "start": {
+          "x": 22.991341781616214,
+          "y": 4.124705982208251
+        },
+        "end": {
+          "x": 23.705341781616212,
+          "y": 4.124705982208251
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "jwjoy6ygu",
+        "start": {
+          "x": 23.752024903091744,
+          "y": 3.278386248235617
+        },
+        "end": {
+          "x": 23.752024903091744,
+          "y": 4.151547098159789
+        },
+        "height": 3,
+        "color": "#555",
+        "thickness": 0.2,
+        "material": "PLASTER"
+      },
+      {
+        "id": "lrkex42dx",
+        "start": {
+          "x": 26.089493278691855,
+          "y": 19.28935775756836
+        },
+        "end": {
+          "x": 34.028493278691855,
+          "y": 19.28935775756836
+        },
+        "height": 3,
+        "thickness": 0.2,
+        "material": "PLASTER"
+      }
+    ],
+    "furniture": [
+      {
+        "id": "lnps0ei0r",
+        "type": "DESK",
+        "position": {
+          "x": 26.192944717407226,
+          "y": 0,
+          "z": 6.143274307250977
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "0x54dfzs8",
+        "type": "CHAIR",
+        "position": {
+          "x": 26.14756507873535,
+          "y": 0,
+          "z": 5.458871746063233
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "u8hfizdd3",
+        "type": "DESK",
+        "position": {
+          "x": 26.224322509765624,
+          "y": 0,
+          "z": 6.843274307250977
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "5vboaj9w2",
+        "type": "CHAIR",
+        "position": {
+          "x": 26.171302032470702,
+          "y": 0,
+          "z": 7.4901330947875975
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "uqgcypk2m",
+        "type": "DESK",
+        "position": {
+          "x": 27.285494232177733,
+          "y": 0,
+          "z": 6.125600337982178
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "6ifamzjrg",
+        "type": "CHAIR",
+        "position": {
+          "x": 27.403149032592772,
+          "y": 0,
+          "z": 5.441197299957276
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "3nu1oy4dw",
+        "type": "DESK",
+        "position": {
+          "x": 27.285494232177733,
+          "y": 0,
+          "z": 6.825600337982178
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "1rszb5te2",
+        "type": "CHAIR",
+        "position": {
+          "x": 27.409214401245116,
+          "y": 0,
+          "z": 7.401762771606445
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "gn3he4has",
+        "type": "DESK",
+        "position": {
+          "x": 31.089456653594972,
+          "y": 0,
+          "z": 6.092142105102539
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "yzg42l6b7",
+        "type": "CHAIR",
+        "position": {
+          "x": 28.623386001586915,
+          "y": 0,
+          "z": 5.441197299957276
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "5xs982fgj",
+        "type": "DESK",
+        "position": {
+          "x": 28.735494232177736,
+          "y": 0,
+          "z": 6.825600337982178
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "jtm2ky9ta",
+        "type": "CHAIR",
+        "position": {
+          "x": 28.629449462890626,
+          "y": 0,
+          "z": 7.4724586486816404
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "by1czk2mp",
+        "type": "DESK",
+        "position": {
+          "x": 30.185494232177735,
+          "y": 0,
+          "z": 6.125600337982178
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "h7f8yethb",
+        "type": "CHAIR",
+        "position": {
+          "x": 29.967341232299805,
+          "y": 0,
+          "z": 5.441197299957276
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "0pp3723u8",
+        "type": "DESK",
+        "position": {
+          "x": 30.185494232177735,
+          "y": 0,
+          "z": 6.825600337982178
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "6sbylxgpk",
+        "type": "CHAIR",
+        "position": {
+          "x": 30.00875358581543,
+          "y": 0,
+          "z": 7.45478515625
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "jwl171zh4",
+        "type": "DESK",
+        "position": {
+          "x": 28.765958786010742,
+          "y": 0,
+          "z": 6.1463942527771
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "b1cdsrziv",
+        "type": "CHAIR",
+        "position": {
+          "x": 31.099206924438477,
+          "y": 0,
+          "z": 5.441197299957276
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "nz4jc6fme",
+        "type": "DESK",
+        "position": {
+          "x": 31.12294578552246,
+          "y": 0,
+          "z": 6.805581760406494
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "nedl6fvq7",
+        "type": "CHAIR",
+        "position": {
+          "x": 31.119075775146484,
+          "y": 0,
+          "z": 7.5078075408935545
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "ri00o1w8a",
+        "type": "CHAIR",
+        "position": {
+          "x": 24.529689598083493,
+          "y": 0,
+          "z": 3.9646570205688487
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "vz3azgm71",
+        "type": "DESK",
+        "position": {
+          "x": 25.125070190429685,
+          "y": 0,
+          "z": 3.9099538803100575
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "2xes4epev",
+        "type": "DESK",
+        "position": {
+          "x": 25.865543651580808,
+          "y": 0,
+          "z": 3.875118756294251
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "47gcyuzkz",
+        "type": "CHAIR",
+        "position": {
+          "x": 26.287472343444826,
+          "y": 0,
+          "z": 3.9450887441635114
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "ek7ywemnp",
+        "type": "DESK",
+        "position": {
+          "x": 28.87381477355957,
+          "y": 0,
+          "z": 3.8551196098327623
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "4uzf8xvaf",
+        "type": "CHAIR",
+        "position": {
+          "x": 27.625401496887203,
+          "y": 0,
+          "z": 3.9146062374115003
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "r3dwzb9fs",
+        "type": "DESK",
+        "position": {
+          "x": 28.207287883758543,
+          "y": 0,
+          "z": 3.847010087966919
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "sqk0oce3a",
+        "type": "CHAIR",
+        "position": {
+          "x": 29.42114543914795,
+          "y": 0,
+          "z": 3.9454964637756333
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "6ck1bxreq",
+        "type": "DESK",
+        "position": {
+          "x": 33.06966094970703,
+          "y": 0,
+          "z": 3.928897857666014
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "b21z0da2n",
+        "type": "CHAIR",
+        "position": {
+          "x": 31.835051155090326,
+          "y": 0,
+          "z": 3.891752481460572
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "b2c4hu61g",
+        "type": "DESK",
+        "position": {
+          "x": 32.40313405990601,
+          "y": 0,
+          "z": 3.9207883358001707
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "nj5m1j663",
+        "type": "CHAIR",
+        "position": {
+          "x": 33.58938083648682,
+          "y": 0,
+          "z": 4.0054702758789045
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "8nqtsgsso",
+        "type": "DESK",
+        "position": {
+          "x": 33.78346223831177,
+          "y": 0,
+          "z": 6.942330932617187
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "j6cl8io04",
+        "type": "DESK",
+        "position": {
+          "x": 37.138917255401616,
+          "y": 0,
+          "z": 6.899500560760497
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "6b5sj1bji",
+        "type": "DESK",
+        "position": {
+          "x": 36.519400501251226,
+          "y": 0,
+          "z": 5.137401866912841
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "a2y5gorsh",
+        "type": "CHAIR",
+        "position": {
+          "x": 36.36980133056641,
+          "y": 0,
+          "z": 4.3879253387451165
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "qy86rwq4v",
+        "type": "CHAIR",
+        "position": {
+          "x": 27.567164993286134,
+          "y": 0,
+          "z": 10.292426300048827
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "doo0v5sfy",
+        "type": "DESK",
+        "position": {
+          "x": 26.136819076538085,
+          "y": 0,
+          "z": 10.226931762695312
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "h5blacog4",
+        "type": "DESK",
+        "position": {
+          "x": 26.836819076538085,
+          "y": 0,
+          "z": 10.213225555419921
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "70qduxgen",
+        "type": "CHAIR",
+        "position": {
+          "x": 25.5156307220459,
+          "y": 0,
+          "z": 10.206401062011718
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "quieyxj7p",
+        "type": "CHAIR",
+        "position": {
+          "x": 27.54894180297852,
+          "y": 0,
+          "z": 11.469433593749999
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "wv0fit13t",
+        "type": "DESK",
+        "position": {
+          "x": 26.11859588623047,
+          "y": 0,
+          "z": 11.403939056396483
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "wqfzpqn8q",
+        "type": "DESK",
+        "position": {
+          "x": 26.81859588623047,
+          "y": 0,
+          "z": 11.390232849121093
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "q2ju90sl4",
+        "type": "CHAIR",
+        "position": {
+          "x": 25.497407531738283,
+          "y": 0,
+          "z": 11.38340835571289
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "22hw62o4l",
+        "type": "CHAIR",
+        "position": {
+          "x": 27.53771133422852,
+          "y": 0,
+          "z": 12.768925476074218
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "mxqofbblh",
+        "type": "DESK",
+        "position": {
+          "x": 26.12919692993164,
+          "y": 0,
+          "z": 12.68159942626953
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "hpppbsc6y",
+        "type": "DESK",
+        "position": {
+          "x": 26.82919692993164,
+          "y": 0,
+          "z": 12.66789321899414
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "z1918jpol",
+        "type": "CHAIR",
+        "position": {
+          "x": 25.508008575439455,
+          "y": 0,
+          "z": 12.661068725585936
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "l3ittx27g",
+        "type": "CHAIR",
+        "position": {
+          "x": 27.555184555053714,
+          "y": 0,
+          "z": 13.965804862976073
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "gjniaxjtl",
+        "type": "DESK",
+        "position": {
+          "x": 26.124838638305665,
+          "y": 0,
+          "z": 13.900310325622558
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "p30v8mwd5",
+        "type": "DESK",
+        "position": {
+          "x": 26.824838638305664,
+          "y": 0,
+          "z": 13.886604118347167
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "drm16h9th",
+        "type": "CHAIR",
+        "position": {
+          "x": 25.503650283813478,
+          "y": 0,
+          "z": 13.879779624938964
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "3k765figb",
+        "type": "CHAIR",
+        "position": {
+          "x": 27.54032249450684,
+          "y": 0,
+          "z": 15.21711139678955
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "dppy3sir6",
+        "type": "DESK",
+        "position": {
+          "x": 26.10997657775879,
+          "y": 0,
+          "z": 15.151616859436034
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "eggrei38p",
+        "type": "DESK",
+        "position": {
+          "x": 26.80997657775879,
+          "y": 0,
+          "z": 15.137910652160643
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "p4zvgermf",
+        "type": "CHAIR",
+        "position": {
+          "x": 25.488788223266603,
+          "y": 0,
+          "z": 15.13108615875244
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "72vj3qlk7",
+        "type": "DESK",
+        "position": {
+          "x": 26.49441795349121,
+          "y": 0,
+          "z": 9.342124557495117
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "xl4xbd9ju",
+        "type": "CHAIR",
+        "position": {
+          "x": 26.48759346008301,
+          "y": 0,
+          "z": 8.742124557495115
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "yyyroztba",
+        "type": "CHAIR",
+        "position": {
+          "x": 30.749257278442386,
+          "y": 0,
+          "z": 10.252982902526854
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "wxfzztf5n",
+        "type": "DESK",
+        "position": {
+          "x": 29.449900436401368,
+          "y": 0,
+          "z": 10.20931987762451
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "d19p7efts",
+        "type": "DESK",
+        "position": {
+          "x": 30.149900436401367,
+          "y": 0,
+          "z": 10.19561367034912
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "sy80qqvv8",
+        "type": "CHAIR",
+        "position": {
+          "x": 28.80688056945801,
+          "y": 0,
+          "z": 10.27611618041992
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "8u9cqvq7d",
+        "type": "CHAIR",
+        "position": {
+          "x": 30.73103408813477,
+          "y": 0,
+          "z": 11.429990196228026
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "21ijggc8x",
+        "type": "DESK",
+        "position": {
+          "x": 29.431677246093752,
+          "y": 0,
+          "z": 11.386327171325682
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "s5mv94gjh",
+        "type": "DESK",
+        "position": {
+          "x": 30.13167724609375,
+          "y": 0,
+          "z": 11.372620964050292
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "ncvotb0ln",
+        "type": "CHAIR",
+        "position": {
+          "x": 28.788657379150393,
+          "y": 0,
+          "z": 11.453123474121092
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "rp29rohid",
+        "type": "CHAIR",
+        "position": {
+          "x": 30.74163513183594,
+          "y": 0,
+          "z": 12.707650566101073
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "c1ujm0ywp",
+        "type": "DESK",
+        "position": {
+          "x": 29.442278289794924,
+          "y": 0,
+          "z": 12.663987541198729
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "k9xrrsz8l",
+        "type": "DESK",
+        "position": {
+          "x": 30.142278289794923,
+          "y": 0,
+          "z": 12.650281333923338
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "t2w9abd5f",
+        "type": "CHAIR",
+        "position": {
+          "x": 28.799258422851565,
+          "y": 0,
+          "z": 12.73078384399414
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "n0amxvli6",
+        "type": "CHAIR",
+        "position": {
+          "x": 30.737276840209965,
+          "y": 0,
+          "z": 13.9263614654541
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "nserlbzir",
+        "type": "DESK",
+        "position": {
+          "x": 29.437919998168947,
+          "y": 0,
+          "z": 13.882698440551756
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "04l2idktn",
+        "type": "DESK",
+        "position": {
+          "x": 30.137919998168947,
+          "y": 0,
+          "z": 13.868992233276366
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "bwy5lrktw",
+        "type": "CHAIR",
+        "position": {
+          "x": 28.79490013122559,
+          "y": 0,
+          "z": 13.949494743347167
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "abzck4unf",
+        "type": "CHAIR",
+        "position": {
+          "x": 30.72241477966309,
+          "y": 0,
+          "z": 15.177667999267577
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "za90cajpw",
+        "type": "DESK",
+        "position": {
+          "x": 29.423057937622072,
+          "y": 0,
+          "z": 15.134004974365233
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "fewbvtbif",
+        "type": "DESK",
+        "position": {
+          "x": 30.12305793762207,
+          "y": 0,
+          "z": 15.120298767089842
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "uteqpqmrd",
+        "type": "CHAIR",
+        "position": {
+          "x": 28.780038070678714,
+          "y": 0,
+          "z": 15.200801277160643
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "06h7m2eid",
+        "type": "DESK",
+        "position": {
+          "x": 29.807499313354494,
+          "y": 0,
+          "z": 9.324512672424316
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "1rmhrq3hc",
+        "type": "CHAIR",
+        "position": {
+          "x": 29.80067481994629,
+          "y": 0,
+          "z": 8.724512672424314
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "jqydxagdv",
+        "type": "DESK",
+        "position": {
+          "x": 32.626190948486325,
+          "y": 0,
+          "z": 10.253434944152831
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "ow1cefckp",
+        "type": "DESK",
+        "position": {
+          "x": 33.32619094848633,
+          "y": 0,
+          "z": 10.23972873687744
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "8wmbv21j6",
+        "type": "CHAIR",
+        "position": {
+          "x": 32.014730072021486,
+          "y": 0,
+          "z": 10.190893936157225
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "ofiifr1ir",
+        "type": "DESK",
+        "position": {
+          "x": 32.60796775817872,
+          "y": 0,
+          "z": 11.430442237854002
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "lu4u4eoz9",
+        "type": "DESK",
+        "position": {
+          "x": 33.30796775817871,
+          "y": 0,
+          "z": 11.416736030578612
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "htmqqx7bg",
+        "type": "CHAIR",
+        "position": {
+          "x": 31.99650688171387,
+          "y": 0,
+          "z": 11.367901229858397
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "tayg3ojsi",
+        "type": "DESK",
+        "position": {
+          "x": 32.61856880187989,
+          "y": 0,
+          "z": 12.70810260772705
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "y28daho5x",
+        "type": "DESK",
+        "position": {
+          "x": 33.318568801879884,
+          "y": 0,
+          "z": 12.694396400451659
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "4rvo8su2x",
+        "type": "CHAIR",
+        "position": {
+          "x": 32.00710792541504,
+          "y": 0,
+          "z": 12.645561599731444
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "uckhuca6a",
+        "type": "DESK",
+        "position": {
+          "x": 32.61421051025391,
+          "y": 0,
+          "z": 13.926813507080077
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "b6xxxrrpf",
+        "type": "DESK",
+        "position": {
+          "x": 33.31421051025391,
+          "y": 0,
+          "z": 13.913107299804686
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "a5tvwnas7",
+        "type": "CHAIR",
+        "position": {
+          "x": 32.002749633789065,
+          "y": 0,
+          "z": 13.864272499084471
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "kujllv8ic",
+        "type": "DESK",
+        "position": {
+          "x": 32.59934844970704,
+          "y": 0,
+          "z": 15.178120040893553
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "t6m3brwz1",
+        "type": "DESK",
+        "position": {
+          "x": 33.29934844970703,
+          "y": 0,
+          "z": 15.164413833618163
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "6cd23hwna",
+        "type": "CHAIR",
+        "position": {
+          "x": 31.98788757324219,
+          "y": 0,
+          "z": 15.115579032897948
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "nfp3b4ocb",
+        "type": "DESK",
+        "position": {
+          "x": 32.98378982543946,
+          "y": 0,
+          "z": 9.368627738952636
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "d4sd975ny",
+        "type": "CHAIR",
+        "position": {
+          "x": 32.976965332031256,
+          "y": 0,
+          "z": 8.768627738952635
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "965iqnsih",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.20872192382813,
+          "y": 0,
+          "z": 10.130797767639159
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "h4emaprg4",
+        "type": "DESK",
+        "position": {
+          "x": 35.939272308349615,
+          "y": 0,
+          "z": 10.23582305908203
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "mbgjyx2pa",
+        "type": "DESK",
+        "position": {
+          "x": 36.63927230834961,
+          "y": 0,
+          "z": 10.22211685180664
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "pqmb4ngfp",
+        "type": "CHAIR",
+        "position": {
+          "x": 35.3488151550293,
+          "y": 0,
+          "z": 10.173282051086424
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "621vxof01",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.19049873352051,
+          "y": 0,
+          "z": 11.30780506134033
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "08qlaoiiw",
+        "type": "DESK",
+        "position": {
+          "x": 35.92104911804199,
+          "y": 0,
+          "z": 11.412830352783201
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "heo3hf89f",
+        "type": "DESK",
+        "position": {
+          "x": 36.621049118041995,
+          "y": 0,
+          "z": 11.39912414550781
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "r8wod7z37",
+        "type": "CHAIR",
+        "position": {
+          "x": 35.330591964721684,
+          "y": 0,
+          "z": 11.350289344787596
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "bcfgso9mb",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.201099777221685,
+          "y": 0,
+          "z": 12.585465431213377
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "10tmqqiy3",
+        "type": "DESK",
+        "position": {
+          "x": 35.931650161743164,
+          "y": 0,
+          "z": 12.690490722656248
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "dz6od0k12",
+        "type": "DESK",
+        "position": {
+          "x": 36.63165016174317,
+          "y": 0,
+          "z": 12.676784515380858
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "visu9vdct",
+        "type": "CHAIR",
+        "position": {
+          "x": 35.341193008422856,
+          "y": 0,
+          "z": 12.627949714660643
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "ml4j73mij",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.19674148559571,
+          "y": 0,
+          "z": 13.804176330566404
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "45bp58ylo",
+        "type": "DESK",
+        "position": {
+          "x": 35.92729187011719,
+          "y": 0,
+          "z": 13.909201622009276
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "kzypn9g7o",
+        "type": "DESK",
+        "position": {
+          "x": 36.62729187011719,
+          "y": 0,
+          "z": 13.895495414733885
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "cb95w4n72",
+        "type": "CHAIR",
+        "position": {
+          "x": 35.33683471679688,
+          "y": 0,
+          "z": 13.84666061401367
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "jrvhtu6wv",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.181879425048834,
+          "y": 0,
+          "z": 15.055482864379881
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "hgvgkn5w3",
+        "type": "DESK",
+        "position": {
+          "x": 35.91242980957031,
+          "y": 0,
+          "z": 15.160508155822752
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "d39ascfdt",
+        "type": "DESK",
+        "position": {
+          "x": 36.612429809570315,
+          "y": 0,
+          "z": 15.146801948547362
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "ylbfhcyln",
+        "type": "CHAIR",
+        "position": {
+          "x": 35.321972656250004,
+          "y": 0,
+          "z": 15.097967147827147
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "7xonwneob",
+        "type": "DESK",
+        "position": {
+          "x": 36.296871185302734,
+          "y": 0,
+          "z": 9.351015853881835
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "ogd5qaxg2",
+        "type": "CHAIR",
+        "position": {
+          "x": 36.29004669189453,
+          "y": 0,
+          "z": 8.751015853881833
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "jrpd5shu4",
+        "type": "CHAIR",
+        "position": {
+          "x": 34.06368179321289,
+          "y": 0,
+          "z": 10.190419006347655
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "xop02uwwh",
+        "type": "CHAIR",
+        "position": {
+          "x": 34.04545860290528,
+          "y": 0,
+          "z": 11.367426300048827
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "t02ywereb",
+        "type": "CHAIR",
+        "position": {
+          "x": 34.05605964660645,
+          "y": 0,
+          "z": 12.645086669921874
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "24rg1inme",
+        "type": "CHAIR",
+        "position": {
+          "x": 34.05170135498047,
+          "y": 0,
+          "z": 13.863797569274901
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "1uqobei2z",
+        "type": "CHAIR",
+        "position": {
+          "x": 34.0368392944336,
+          "y": 0,
+          "z": 15.115104103088377
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "6ldaejy5v",
+        "type": "CHAIR",
+        "position": {
+          "x": 41.47037048339844,
+          "y": 0,
+          "z": 15.629152679443362
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "t7w9kk2n3",
+        "type": "DESK",
+        "position": {
+          "x": 41.47037048339844,
+          "y": 0,
+          "z": 16.229152679443356
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "st6cwmq9k",
+        "type": "DESK",
+        "position": {
+          "x": 41.48407669067383,
+          "y": 0,
+          "z": 16.92915267944336
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "q97k6o7tj",
+        "type": "CHAIR",
+        "position": {
+          "x": 41.490901184082034,
+          "y": 0,
+          "z": 17.52915267944336
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "j6zo8mh61",
+        "type": "DESK",
+        "position": {
+          "x": 42.425617980957036,
+          "y": 0,
+          "z": 16.2370735168457
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "xl79anyta",
+        "type": "CHAIR",
+        "position": {
+          "x": 42.425617980957036,
+          "y": 0,
+          "z": 15.637073516845707
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "78catdcfl",
+        "type": "DESK",
+        "position": {
+          "x": 42.439324188232426,
+          "y": 0,
+          "z": 16.937073516845704
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "nlzlqy7ls",
+        "type": "CHAIR",
+        "position": {
+          "x": 42.44614868164063,
+          "y": 0,
+          "z": 17.537073516845705
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "5q448agla",
+        "type": "CHAIR",
+        "position": {
+          "x": 41.531506347656254,
+          "y": 0,
+          "z": 18.526416778564457
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "5cua0hhxa",
+        "type": "DESK",
+        "position": {
+          "x": 41.531506347656254,
+          "y": 0,
+          "z": 19.12641677856445
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "rehiqh0ez",
+        "type": "DESK",
+        "position": {
+          "x": 41.545212554931645,
+          "y": 0,
+          "z": 19.826416778564454
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "gv4n67r02",
+        "type": "CHAIR",
+        "position": {
+          "x": 41.55203704833985,
+          "y": 0,
+          "z": 20.426416778564455
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "n5122r7w0",
+        "type": "DESK",
+        "position": {
+          "x": 42.48675384521485,
+          "y": 0,
+          "z": 19.134337615966796
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "2dw3i3v45",
+        "type": "CHAIR",
+        "position": {
+          "x": 42.48675384521485,
+          "y": 0,
+          "z": 18.534337615966802
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "ypgm84dut",
+        "type": "DESK",
+        "position": {
+          "x": 42.50046005249024,
+          "y": 0,
+          "z": 19.8343376159668
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "yvjxwhl5h",
+        "type": "CHAIR",
+        "position": {
+          "x": 42.50728454589844,
+          "y": 0,
+          "z": 20.4343376159668
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "zhxlzbxjf",
+        "type": "CHAIR",
+        "position": {
+          "x": 40.463312530517584,
+          "y": 0,
+          "z": 21.049474334716802
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "cba1f2u05",
+        "type": "DESK",
+        "position": {
+          "x": 40.44600906372071,
+          "y": 0,
+          "z": 21.649474334716796
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "dat831l58",
+        "type": "DESK",
+        "position": {
+          "x": 40.477018737792974,
+          "y": 0,
+          "z": 22.320934677124026
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "0egi55z1l",
+        "type": "CHAIR",
+        "position": {
+          "x": 40.48384323120118,
+          "y": 0,
+          "z": 22.9494743347168
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "lgryx2mld",
+        "type": "CHAIR",
+        "position": {
+          "x": 36.856456756591804,
+          "y": 0,
+          "z": 25.589554977417
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "4dqyguxqr",
+        "type": "DESK",
+        "position": {
+          "x": 36.856456756591804,
+          "y": 0,
+          "z": 26.189554977416993
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#fddaa5"
+      },
+      {
+        "id": "483t99oil",
+        "type": "DESK",
+        "position": {
+          "x": 36.870162963867195,
+          "y": 0,
+          "z": 26.889554977416996
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#fddaa5"
+      },
+      {
+        "id": "z0e459bv7",
+        "type": "CHAIR",
+        "position": {
+          "x": 36.8769874572754,
+          "y": 0,
+          "z": 27.489554977416997
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "ubkc0csvk",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.8463607788086,
+          "y": 0,
+          "z": 25.594439315795906
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "u3xmetva8",
+        "type": "DESK",
+        "position": {
+          "x": 37.8463607788086,
+          "y": 0,
+          "z": 26.1944393157959
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#fddaa5"
+      },
+      {
+        "id": "4hrg2r4ge",
+        "type": "DESK",
+        "position": {
+          "x": 37.86006698608399,
+          "y": 0,
+          "z": 26.894439315795903
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#fddaa5"
+      },
+      {
+        "id": "1m3p2yqxz",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.866891479492196,
+          "y": 0,
+          "z": 27.494439315795905
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "ky1yjxs6n",
+        "type": "CHAIR",
+        "position": {
+          "x": 33.784749603271486,
+          "y": 0,
+          "z": 6.270960807800293
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "nl0z3oa4k",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.21260757446289,
+          "y": 0,
+          "z": 6.37608585357666
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "5x9ghqfet",
+        "type": "CHAIR",
+        "position": {
+          "x": 44.522899627685554,
+          "y": 0,
+          "z": 25.01243171691895
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "jkj1gp0ln",
+        "type": "DESK",
+        "position": {
+          "x": 44.668842315673835,
+          "y": 0,
+          "z": 24.184965896606446
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "09vx1vbly",
+        "type": "CHAIR",
+        "position": {
+          "x": 44.489242553710945,
+          "y": 0,
+          "z": 23.414347839355475
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "tdphyaqo3",
+        "type": "DESK",
+        "position": {
+          "x": 45.741403198242196,
+          "y": 0,
+          "z": 24.19429054260254
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "bw85gdri9",
+        "type": "CHAIR",
+        "position": {
+          "x": 45.24104080200196,
+          "y": 0,
+          "z": 25.008599472045905
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "zjl43oi2l",
+        "type": "CHAIR",
+        "position": {
+          "x": 45.85416717529298,
+          "y": 0,
+          "z": 24.952259826660164
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "iv5rl0v26",
+        "type": "CHAIR",
+        "position": {
+          "x": 45.18113098144532,
+          "y": 0,
+          "z": 23.44989662170411
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "fzytil629",
+        "type": "CHAIR",
+        "position": {
+          "x": 45.83360595703126,
+          "y": 0,
+          "z": 23.446064376831064
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "cf5tqp7dr",
+        "type": "CHAIR",
+        "position": {
+          "x": 36.82793197631837,
+          "y": 0,
+          "z": 28.171831893920906
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "uroql0s3j",
+        "type": "DESK",
+        "position": {
+          "x": 36.82793197631837,
+          "y": 0,
+          "z": 28.7718318939209
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#fddaa5"
+      },
+      {
+        "id": "zpc543862",
+        "type": "DESK",
+        "position": {
+          "x": 36.84163818359376,
+          "y": 0,
+          "z": 29.471831893920903
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#fddaa5"
+      },
+      {
+        "id": "rufg1z6mi",
+        "type": "CHAIR",
+        "position": {
+          "x": 36.84846267700196,
+          "y": 0,
+          "z": 30.071831893920905
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "4s60hc93m",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.817835998535166,
+          "y": 0,
+          "z": 28.176716232299814
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "0hvd4uhug",
+        "type": "DESK",
+        "position": {
+          "x": 37.817835998535166,
+          "y": 0,
+          "z": 28.77671623229981
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#fddaa5"
+      },
+      {
+        "id": "c0v4vunnd",
+        "type": "DESK",
+        "position": {
+          "x": 37.83154220581056,
+          "y": 0,
+          "z": 29.47671623229981
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#fddaa5"
+      },
+      {
+        "id": "47712d48g",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.83836669921876,
+          "y": 0,
+          "z": 30.076716232299813
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "cbnfbl3pp",
+        "type": "CHAIR",
+        "position": {
+          "x": 36.79940719604493,
+          "y": 0,
+          "z": 30.72993507385255
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "jpg5djgea",
+        "type": "DESK",
+        "position": {
+          "x": 36.79940719604493,
+          "y": 0,
+          "z": 31.329935073852543
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f3c88d"
+      },
+      {
+        "id": "c1q1wawkx",
+        "type": "DESK",
+        "position": {
+          "x": 36.81311340332032,
+          "y": 0,
+          "z": 32.02993507385254
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f3c88d"
+      },
+      {
+        "id": "xe3usmxay",
+        "type": "CHAIR",
+        "position": {
+          "x": 36.819937896728526,
+          "y": 0,
+          "z": 32.62993507385255
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "90ae0l252",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.78931121826173,
+          "y": 0,
+          "z": 30.734819412231456
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "kp4hf29hr",
+        "type": "DESK",
+        "position": {
+          "x": 37.78931121826173,
+          "y": 0,
+          "z": 31.33481941223145
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f3c88d"
+      },
+      {
+        "id": "0rpbv1x9u",
+        "type": "DESK",
+        "position": {
+          "x": 37.80301742553712,
+          "y": 0,
+          "z": 32.03481941223146
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f3c88d"
+      },
+      {
+        "id": "akdu6wg28",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.809841918945324,
+          "y": 0,
+          "z": 32.63481941223145
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "9z91qg4db",
+        "type": "CHAIR",
+        "position": {
+          "x": 36.96427230834962,
+          "y": 0,
+          "z": 34.184232711792006
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "e3uup75od",
+        "type": "DESK",
+        "position": {
+          "x": 37.53973846435548,
+          "y": 0,
+          "z": 34.93468360900879
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "wt5t0uata",
+        "type": "CHAIR",
+        "position": {
+          "x": 36.99701385498048,
+          "y": 0,
+          "z": 35.70565452575685
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "ksfq19tdu",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.673296356201185,
+          "y": 0,
+          "z": 34.16469154357911
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "r6rhcq8pp",
+        "type": "DESK",
+        "position": {
+          "x": 39.03034057617189,
+          "y": 0,
+          "z": 34.93956413269044
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "qv15fmkux",
+        "type": "CHAIR",
+        "position": {
+          "x": 37.73046340942384,
+          "y": 0,
+          "z": 35.69832420349122
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "i5x11rxpc",
+        "type": "CHAIR",
+        "position": {
+          "x": 39.44567108154298,
+          "y": 0,
+          "z": 34.14186592102052
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "feh0cq79r",
+        "type": "CHAIR",
+        "position": {
+          "x": 38.73664703369142,
+          "y": 0,
+          "z": 34.161407089233414
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "tzjjudixu",
+        "type": "CHAIR",
+        "position": {
+          "x": 39.50283813476564,
+          "y": 0,
+          "z": 35.675498580932626
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "3578t0pgr",
+        "type": "CHAIR",
+        "position": {
+          "x": 38.76938858032228,
+          "y": 0,
+          "z": 35.682828903198256
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "3a8n7860e",
+        "type": "CHAIR",
+        "position": {
+          "x": 45.68001556396485,
+          "y": 0,
+          "z": 30.91704521179199
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "bgd9u0pza",
+        "type": "DESK",
+        "position": {
+          "x": 44.45004425048828,
+          "y": 0,
+          "z": 31.272080039978025
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "83acvsp6f",
+        "type": "DESK",
+        "position": {
+          "x": 45.150044250488286,
+          "y": 0,
+          "z": 31.258373832702635
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "f8vmij8uk",
+        "type": "CHAIR",
+        "position": {
+          "x": 43.84642639160157,
+          "y": 0,
+          "z": 30.972686386108396
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "lk1xjf9lv",
+        "type": "CHAIR",
+        "position": {
+          "x": 45.651996612548835,
+          "y": 0,
+          "z": 31.615699386596674
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "029iauca6",
+        "type": "DESK",
+        "position": {
+          "x": 44.43518218994141,
+          "y": 0,
+          "z": 32.5233865737915
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "hk0s0uilg",
+        "type": "DESK",
+        "position": {
+          "x": 45.13518218994141,
+          "y": 0,
+          "z": 32.50968036651611
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "t6m2nfs2j",
+        "type": "CHAIR",
+        "position": {
+          "x": 43.81840744018555,
+          "y": 0,
+          "z": 31.61870727539062
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "uai2w9pbc",
+        "type": "CHAIR",
+        "position": {
+          "x": 43.72101211547852,
+          "y": 0,
+          "z": 32.94242210388183
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "l9zkz92hg",
+        "type": "CHAIR",
+        "position": {
+          "x": 43.74903106689454,
+          "y": 0,
+          "z": 32.29640121459961
+        },
+        "rotation": 90,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "ums6hlzd7",
+        "type": "CHAIR",
+        "position": {
+          "x": 45.554601287841805,
+          "y": 0,
+          "z": 32.939414215087886
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "k1f19lp01",
+        "type": "CHAIR",
+        "position": {
+          "x": 45.58262023925782,
+          "y": 0,
+          "z": 32.240760040283206
+        },
+        "rotation": 270,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "wx9mo76nv",
+        "type": "CHAIR",
+        "position": {
+          "x": 45.7962501525879,
+          "y": 0,
+          "z": 28.01288261413575
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "0rwstfqv9",
+        "type": "CHAIR",
+        "position": {
+          "x": 45.183123779296885,
+          "y": 0,
+          "z": 28.069222259521492
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "wlhpbzcdz",
+        "type": "CHAIR",
+        "position": {
+          "x": 44.46498260498048,
+          "y": 0,
+          "z": 28.073054504394538
+        },
+        "rotation": 180,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "zu467yxon",
+        "type": "DESK",
+        "position": {
+          "x": 44.61092529296876,
+          "y": 0,
+          "z": 27.245588684082033
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "q7glt7yj6",
+        "type": "DESK",
+        "position": {
+          "x": 45.68348617553712,
+          "y": 0,
+          "z": 27.25491333007813
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 1.4,
+          "height": 0.72,
+          "depth": 0.7
+        },
+        "color": "#f5f5f5"
+      },
+      {
+        "id": "lr91h2dgw",
+        "type": "CHAIR",
+        "position": {
+          "x": 45.77568893432618,
+          "y": 0,
+          "z": 26.50668716430665
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "5hvi1ncvu",
+        "type": "CHAIR",
+        "position": {
+          "x": 45.123213958740244,
+          "y": 0,
+          "z": 26.510519409179697
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      },
+      {
+        "id": "c191odkax",
+        "type": "CHAIR",
+        "position": {
+          "x": 44.43132553100587,
+          "y": 0,
+          "z": 26.474970626831063
+        },
+        "rotation": 0,
+        "dimensions": {
+          "width": 0.5,
+          "height": 0.5,
+          "depth": 0.5
+        },
+        "color": "#333"
+      }
+    ],
+    "devices": [
+      {
+        "id": "x4yioojpj",
+        "type": "AP",
+        "position": {
+          "x": 6.2,
+          "y": 2.7,
+          "z": 6.2
+        },
+        "label": "AP",
+        "color": "#ffffff"
+      },
+      {
+        "id": "blinx0mdg",
+        "type": "AP",
+        "position": {
+          "x": 6.8,
+          "y": 2.7,
+          "z": 12.6
+        },
+        "label": "AP",
+        "color": "#ffffff"
+      },
+      {
+        "id": "mk4bpw205",
+        "type": "AP",
+        "position": {
+          "x": 10.6,
+          "y": 2.7,
+          "z": 15
+        },
+        "label": "AP",
+        "color": "#ffffff"
+      },
+      {
+        "id": "0kxwlq9b9",
+        "type": "PBX",
+        "position": {
+          "x": 19.8,
+          "y": 0.9,
+          "z": 3.2
+        },
+        "label": "PBX",
+        "color": "#ffa94d"
+      }
+    ]
+  },
+  "textures": {
+    "floor": {
+      "baseColor": "#6e6e6e",
+      "accentColor": "#6e6e6e",
+      "pattern": "carpet",
+      "scale": 1.2
+    },
+    "ceiling": {
+      "baseColor": "#74736c",
+      "gridColor": "#9ea0a6",
+      "pattern": "grid",
+      "scale": 0.8
+    }
+  }
+}
